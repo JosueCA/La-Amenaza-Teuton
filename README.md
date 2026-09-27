@@ -34,7 +34,7 @@ Los mapas con IA no personalizable requieren la versión del mod La-Amenaza-Teut
 
 #### - La batalla de Stonehenge MOD
 <p align="center">
-    <img src="ScenariosMod/La batalla de Stonehenge MOD/La batalla de Stonehenge MOD.png" style="width: 100%;  max-width: 1024px;max-height:576px;" alt="La batalla de Stonehenge MOD">
+    <img src="ScenariosMod/La batalla de Stonehenge MOD/La batalla de Stonehenge MOD.jpg" style="width: 100%;  max-width: 1024px;max-height:576px;" alt="La batalla de Stonehenge MOD">
 </p>
 
 #### - Tierras Castigadas MOD
