@@ -19,6 +19,12 @@ A python web application, served from a local server, to create or edit random m
     <img src="MODS/CustomMaps.jpg" style="width: 100%;  max-width: 1024px;max-height:576px;" alt="CustomMaps">
 </p>
 
+#### - GreenGround
+Replaces ground texture with grass texture
+<p align="center">
+    <img src="MODS/GreenGround.jpg" style="width: 100%;  max-width: 1024px;max-height:576px;" alt="GreenGround">
+</p>
+
 ## Scenarios for the mod
 
 ### 2026/08/23
