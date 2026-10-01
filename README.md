@@ -1,16 +1,28 @@
 # Imperivm 1 - La Amenaza Teutón
 
-### Sobre el mod
+### About the mod
 [https://josueca.github.io](https://josueca.github.io)
 
-### Descargar
+### Download
 [https://github.com/JosueCA/La-Amenaza-Teuton/releases/](https://github.com/JosueCA/La-Amenaza-Teuton/releases/)
 
+## Customizations
+#### - CelticKingsUI
+Replaces Imperivm Main Menu and UI buttons with Celtic Kings assets
+<p align="center">
+    <img src="MODS/CelticKingsUI.jpg" style="width: 100%;  max-width: 1024px;max-height:576px;" alt="CelticKingsUI">
+</p>
 
-### Escenarios para el mod
+#### - CustomMaps
+A python web application, served from a local server, to create or edit random map templates.
+<p align="center">
+    <img src="MODS/CustomMaps.jpg" style="width: 100%;  max-width: 1024px;max-height:576px;" alt="CustomMaps">
+</p>
+
+## Scenarios for the mod
 
 ### 2026/08/23
-Los mapas con IA no personalizable requieren la versión del mod La-Amenaza-Teuton-v0.6.3 o superior (Con el nuevo perfil 'LAT' de IA)
+Maps with non-customizable AI require mod version La-Amenaza-Teuton-v0.6.3 or higher (with the new 'LAT' AI profile)
 
 #### - AnotherWar
 <p align="center">
