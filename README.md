@@ -30,6 +30,11 @@ Replaces ground texture with grass texture
 ### 2026/08/23
 Maps with non-customizable AI require mod version La-Amenaza-Teuton-v0.6.3 or higher (with the new 'LAT' AI profile)
 
+#### - Sitio de Alesia (M)
+<p align="center">
+    <img src="ScenariosMod/Alesia/AlesiaM.jpg" style="width: 100%;  max-width: 1024px;max-height:576px;" alt="Sitio de Alesia">
+</p>
+
 #### - AnotherWar
 <p align="center">
     <img src="ScenariosMod/AnotherWar/Another War.png" style="width: 100%;  max-width: 1024px;max-height:576px;" alt="AnotherWar">
