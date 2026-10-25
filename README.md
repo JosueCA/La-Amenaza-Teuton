@@ -42,7 +42,7 @@ Maps with non-customizable AI require mod version La-Amenaza-Teuton-v0.6.3 or hi
 
 #### - Colina Romana MOD
 <p align="center">
-    <img src="ScenariosMod/Colina Romana MOD/Colina Romana MOD.png" style="width: 100%;  max-width: 1024px;max-height:576px;" alt="Colina Romana MOD">
+    <img src="ScenariosMod/Colina Romana MOD/Colina Romana MOD.jpg" style="width: 100%;  max-width: 1024px;max-height:576px;" alt="Colina Romana MOD">
 </p>
 
 #### - Cuatro Reinos MOD
