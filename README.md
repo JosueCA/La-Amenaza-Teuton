@@ -55,6 +55,11 @@ Maps with non-customizable AI require mod version La-Amenaza-Teuton-v0.6.3 or hi
     <img src="ScenariosMod/El Valle de los Teutones MOD/El valle de los teutones MOD.png" style="width: 100%;  max-width: 1024px;max-height:576px;" alt="El valle de los teutones MOD">
 </p>
 
+#### - Gergovia Multijugador
+<p align="center">
+    <img src="ScenariosMod/Gergovia Multijugador/Gergovia Multijugador.png" style="width: 100%;  max-width: 1024px;max-height:576px;" alt="Gergovia Multijugador">
+</p>
+
 #### - La batalla de Stonehenge MOD
 <p align="center">
     <img src="ScenariosMod/La batalla de Stonehenge MOD/La batalla de Stonehenge MOD.jpg" style="width: 100%;  max-width: 1024px;max-height:576px;" alt="La batalla de Stonehenge MOD">
