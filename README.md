@@ -65,6 +65,18 @@ Maps with non-customizable AI require mod version La-Amenaza-Teuton-v0.6.3 or hi
     <img src="ScenariosMod/La batalla de Stonehenge MOD/La batalla de Stonehenge MOD.jpg" style="width: 100%;  max-width: 1024px;max-height:576px;" alt="La batalla de Stonehenge MOD">
 </p>
 
+### - Majesty J1 MOD
+**Requires v0.10.0**
+<p align="center">
+    <img src="ScenariosMod/Majesty/Majesty J1.jpg" style="width: 100%;  max-width: 1024px;max-height:576px;" alt="Majesty J1">
+</p>
+
+### - Majesty J2 MOD
+**Requires v0.10.0**
+<p align="center">
+    <img src="ScenariosMod/Majesty/Majesty J2.jpg" style="width: 100%;  max-width: 1024px;max-height:576px;" alt="Majesty J2">
+</p>
+
 #### - Tierras Castigadas MOD
 <p align="center">
     <img src="ScenariosMod/Tierras Castigadas MOD/Tierras Castigadas MOD.png" style="width: 100%;  max-width: 1024px;max-height:576px;" alt="Tierras Castigadas MOD">
