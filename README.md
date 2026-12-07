@@ -6,7 +6,7 @@
 ### Download
 [https://github.com/JosueCA/La-Amenaza-Teuton/releases/](https://github.com/JosueCA/La-Amenaza-Teuton/releases/)
 
-## Customizations
+## Customizations (Inside 'MODS' folder)
 #### - CelticKingsUI
 Replaces Imperivm Main Menu and UI buttons with Celtic Kings assets
 <p align="center">
