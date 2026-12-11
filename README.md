@@ -71,6 +71,12 @@ Maps with non-customizable AI require mod version La-Amenaza-Teuton-v0.6.3 or hi
     <img src="ScenariosMod/Majesty/Majesty J1.jpg" style="width: 100%;  max-width: 1024px;max-height:576px;" alt="Majesty J1">
 </p>
 
+### - Majesty J1G MOD
+**Requires v0.10.0**
+<p align="center">
+    <img src="ScenariosMod/Majesty/Majesty J1G.jpg" style="width: 100%;  max-width: 1024px;max-height:576px;" alt="Majesty J1G">
+</p>
+
 ### - Majesty J2 MOD
 **Requires v0.10.0**
 <p align="center">
