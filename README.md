@@ -40,6 +40,11 @@ Maps with non-customizable AI require mod version La-Amenaza-Teuton-v0.6.3 or hi
     <img src="ScenariosMod/AnotherWar/Another War.png" style="width: 100%;  max-width: 1024px;max-height:576px;" alt="AnotherWar">
 </p>
 
+#### - Caos en las islas MOD
+<p align="center">
+    <img src="ScenariosMod/Caos en las islas MOD/Caos en las islas MOD.jpg" style="width: 100%;  max-width: 1024px;max-height:576px;" alt="Caos en las islas MOD">
+</p>
+
 #### - Colina Romana MOD
 <p align="center">
     <img src="ScenariosMod/Colina Romana MOD/Colina Romana MOD.jpg" style="width: 100%;  max-width: 1024px;max-height:576px;" alt="Colina Romana MOD">
